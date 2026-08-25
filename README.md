@@ -56,3 +56,15 @@ Certifique-se de ter o Python 3 instalado juntamente com as bibliotecas necessá
 
 ```bash
 pip install pycryptodome pillow
+```
+
+## ▶️ Executando
+
+- Coloque uma imagem PNG em `img/image.png`.
+- Execute o script principal:
+
+```bash
+python main.py
+```
+
+- Saída: os arquivos gerados estarão em `img/` — `img_cifrada_ecb.bmp` e `img_cifrada_cbc.bmp`.
